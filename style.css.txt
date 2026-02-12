@@ -1,0 +1,28 @@
+body {
+    background-color: #fff0f3; /* Soft pink */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+}
+
+h1 { color: #ff4d6d; }
+.heart-icon { font-size: 50px; animation: pulse 1.5s infinite; }
+.message-box { text-align: left; margin-top: 20px; color: #590d22; }
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
